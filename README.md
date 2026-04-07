@@ -92,7 +92,3 @@ APD Antig/
 | Nonce error / TX stuck | MetaMask → Settings → Advanced → Clear Activity Tab Data |
 
 ---
-
-## 📖 Full Deployment Guide
-
-See [deployment-guide.md](deployment-guide.md) for detailed step-by-step instructions.
