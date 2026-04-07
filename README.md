@@ -17,7 +17,6 @@ APD Antig/
 │   └── js/
 │       └── app.js             # Web3 integration + all logic
 ├── README.md                  # This file
-└── deployment-guide.md        # Detailed deployment walkthrough
 ```
 
 ---
